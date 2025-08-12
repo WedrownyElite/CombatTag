@@ -1,0 +1,92 @@
+# CombatTag Configuration File
+# Plugin Version: 1.0
+
+# Combat Settings
+combat:
+  # Duration of combat tag in seconds
+  duration: 10
+
+  # Drop items on combat logout
+  drop-items-on-logout: true
+
+  # Clear inventory after dropping items
+  clear-inventory-after-drop: true
+
+# Boss Bar Settings
+bossbar:
+  # Enable boss bar display
+  enabled: true
+
+  # Boss bar title (use %time% for remaining time)
+  title: "⚔ COMBAT - %time%s remaining ⚔"
+
+  # Boss bar color (RED, BLUE, GREEN, YELLOW, PINK, PURPLE, WHITE)
+  color: RED
+
+  # Boss bar style (SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20)
+  style: SOLID
+
+# Commands blocked during combat
+blocked-commands:
+  - "home"
+  - "sethome"
+  - "homes"
+  - "delhome"
+  - "tpa"
+  - "tpaccept"
+  - "tpahere"
+  - "spawn"
+  - "warp"
+  - "warps"
+  - "back"
+  - "pv"
+  - "privatevault"
+  - "privatevaults"
+  - "f home"
+  - "f warp"
+  - "fhome"
+  - "fwarp"
+  - "faction home"
+  - "faction warp"
+  - "essentials:home"
+  - "essentials:sethome"
+  - "essentials:spawn"
+  - "essentials:warp"
+  - "essentials:back"
+  - "essentials:tpa"
+  - "essentials:tpaccept"
+
+# Messages
+messages:
+  # Combat start
+  combat-start: "&c⚔ You are now in combat!"
+  combat-warning: "&e⚠ Do not log out or you will lose your items!"
+
+  # Combat end
+  combat-end: "&a✓ You are no longer in combat!"
+
+  # Command blocked
+  command-blocked: "&cYou cannot use this command while in combat!"
+  time-remaining: "&eCombat ends in %time% seconds."
+
+  # Combat logout
+  logout-penalty: "&4You logged out during combat! Your items have been dropped."
+
+  # Admin messages
+  admin-reload: "&aCombatTag configuration reloaded!"
+  admin-check-in-combat: "&c%player% is in combat (%time%s remaining)"
+  admin-check-not-in-combat: "&a%player% is not in combat"
+  admin-force-tagged: "&e%player% has been combat tagged"
+  admin-force-removed: "&a%player%'s combat tag has been removed"
+  admin-player-not-found: "&cPlayer not found!"
+
+# Debug Settings
+debug:
+  # Log combat events
+  log-combat-events: false
+
+  # Log blocked commands
+  log-blocked-commands: false
+
+  # Log item drops
+  log-item-drops: true

@@ -1,0 +1,21 @@
+name: CombatTag
+main: me.elite.combattag.CombatTag
+version: 1.0
+api-version: 1.16
+author: WedrownyElite
+description: Advanced combat tagging system with boss bar display
+
+commands:
+  combattag:
+    description: CombatTag admin commands
+    usage: /combattag <reload|check|force|remove> [player]
+    permission: combattag.admin
+    aliases: [ct, ctag]
+
+permissions:
+  combattag.admin:
+    description: Admin access to combat tag commands
+    default: op
+  combattag.bypass:
+    description: Bypass combat tagging (not recommended)
+    default: false
